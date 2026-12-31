@@ -1,0 +1,25 @@
+# CAGAPE'S CRISP Greens — The Little Backyard Farm
+
+A from-scratch PHP 8.x / MySQL 8.x farm storytelling, e-commerce, and farm-management application.
+
+## Current status
+Phase 1 foundation is scaffolded and locally linted. The home route has a minimal working response; business modules and database-backed pages are not yet implemented.
+
+## Requirements
+- PHP 8.2+ (target: PHP 8.x)
+- MySQL 8.x / InnoDB
+- PHP PDO MySQL extension (`pdo_mysql`)
+- Apache with `mod_rewrite`, or equivalent web-server routing
+- HTTPS in production
+
+## Local setup
+1. Copy `.env.example` to `.env` and set local values.
+2. Create the MySQL database specified by `DB_DATABASE`.
+3. Configure the web server document root to `public/`.
+4. Start a local server for basic route checks: `php -S 127.0.0.1:8000 -t public public/index.php`.
+
+## Security
+Never commit `.env`, real credentials, production customer data, or private uploads. Keep private storage outside `public/`.
+
+## Planned phases
+See `docs/architecture.md` and `docs/development-plan.md`.
