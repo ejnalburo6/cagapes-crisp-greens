@@ -3,7 +3,7 @@
 A from-scratch PHP 8.x / MySQL 8.x farm storytelling, e-commerce, and farm-management application.
 
 ## Current status
-Phase 1 foundation is scaffolded and locally linted. The home route has a minimal working response; business modules and database-backed pages are not yet implemented.
+Phase 1 foundation and Phase 2 authentication/database foundation are scaffolded and PHP-linted. Database-backed workflows require a MySQL 8.x server and PHP pdo_mysql extension, which are not available in the build environment.
 
 ## Requirements
 - PHP 8.2+ (target: PHP 8.x)
@@ -23,3 +23,6 @@ Never commit `.env`, real credentials, production customer data, or private uplo
 
 ## Planned phases
 See `docs/architecture.md` and `docs/development-plan.md`.
+
+## Phase 2 database and administrator setup
+Import `database/schema.sql`, then `database/seed.sql` into a new MySQL 8.x database. Configure `.env`, enable `pdo_mysql`, and run `php bin/create-admin.php` to create the first Super Administrator. See `docs/phase-2-database-auth.md`.

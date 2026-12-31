@@ -1,7 +1,6 @@
 <?php
 declare(strict_types=1);
 
-/** Route definitions are registered by the lightweight router in public/index.php. */
 return [
     ['GET', '/', 'HomeController@index'],
     ['GET', '/our-story', 'PageController@story'],
@@ -13,4 +12,7 @@ return [
     ['GET', '/visit-our-farm', 'VisitController@index'],
     ['GET', '/contact', 'PageController@contact'],
     ['GET', '/admin/login', 'AuthController@showLogin'],
+    ['POST', '/admin/login', 'AuthController@login'],
+    ['POST', '/admin/logout', 'AuthController@logout'],
+    ['GET', '/admin', 'AdminController@index'],
 ];
